@@ -1,0 +1,27 @@
+#a
+{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    text-decoration: underline;
+}
+#message
+{
+    font-size: 30px;
+    text-align: center;
+}
+#email
+{
+    background-color: red;
+}
+#password
+{
+    background-color: orange;
+}
+#age
+{
+    background-color: yellow;
+}
+#button
+{
+    background-color: greenyellow;
+}
